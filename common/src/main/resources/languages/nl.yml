@@ -35,6 +35,7 @@ cmdErrorInvalidUsage: '&cVerkeerde argumenten, probeer: &4{0}'
 cmdErrorSenderNoKingdom: '&cJe zit niet in een kingdom!'
 cmdErrorTargetNoKingdom: '&4{0} &czit niet in een kingdom!'
 cmdErrorKingdomNotExist: '&cHet kingdom &4{0} &cbestaat niet!'
+cmdErrorSideNotExist: '&cDe kant &4{0} &cbestaat niet!'
 cmdErrorRankNotExist: '&cDe rang &4{0} &cbestaat niet!'
 cmdErrorPlayerNotExist: '&cDe speler &4{0} &cbestaat niet!'
 cmdErrorNotOnline: '&cDe speler &4{0} &cis niet online!'
@@ -77,6 +78,7 @@ cmdSetSpawnExplanation: 'Verander de spawn van je kingdom'
 cmdSetSpawnOtherExplanation: 'Verander de spawn van een kingdom'
 cmdKickExplanation: 'Schop een speler uit zijn kingdom'
 cmdSetKingdomExplanation: 'Zet een speler in een kingdom'
+cmdSetKingdomSideExplanation: 'Zet een aangesloten kant van een kingdom'
 cmdInviteExplanation: 'Nodig een speler uit voor je kingdom'
 cmdReloadExplanation: 'Herlaad KingdomCraft'
 cmdTpHereExplanation: 'Teleporteer iedereen van je kingdom naar jou'
@@ -271,6 +273,9 @@ cmdSetKingdomAlready: '&c{0} &4hoort al bij &4{1}&c!'
 cmdSetKingdomTarget: '&aJe bent bent nu aangesloten bij &2{0}&a!'
 cmdSetKingdomSender: '&aJe hebt &2{0} &aaangesloten bij &2{1}&a!'
 
+# /k setside
+cmdSetSideSender: '&2{0} &ais nu aangesloten bij &2{1}&a!'
+
 # /k create
 cmdCreate: '&aJe hebt het kingdom &2{0} &aaangemaakt!'
 
@@ -415,6 +420,11 @@ menuKingdomInfoItemLoreRanks: '&7Klik om alle rangen van dit kingdom te bekijken
 
 menuKingdomInfoItemRelations: '&6Relaties'
 menuKingdomInfoItemLoreRelations: '&7Klik om alle relaties met van dit kingdom te bekijken'
+
+menuKingdomInfoItemSidedWith: '&6Aangesloten bij &7(&a{0}&7)'
+sidedWithNeither: 'Nog niet gekozen'
+sidedWithValor: 'Valor'
+sidedWithBandits: 'De Bandieten'
 
 menuKingdomInfoItemMembers: '&6Leden &7(&a{0}&a)'
 menuKingdomInfoItemLoreMembers: '&7Klik om alle leden van dit kingdom te bekijken'

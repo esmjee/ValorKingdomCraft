@@ -37,6 +37,10 @@ public interface Kingdom extends Model, AttributeHolder {
 
     void setDisplay(String display);
 
+    Side getSide();
+
+    void setSide(Side side);
+
     String getPrefix();
 
     void setPrefix(String prefix);

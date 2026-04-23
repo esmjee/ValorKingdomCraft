@@ -114,6 +114,7 @@ public class CommandManagerImpl implements CommandManager {
         addCommand(new DemoteCommand(kdc));
 
         addCommand(new SetKingdomCommand(kdc));
+        addCommand(new SetKingdomSideCommand(kdc));
         addCommand(new KickCommand(kdc));
 
         addCommand(new SpawnOtherCommand(kdc));

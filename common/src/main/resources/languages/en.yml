@@ -35,6 +35,7 @@ cmdErrorInvalidUsage: '&cInvalid arguments, try: &4{0}'
 cmdErrorSenderNoKingdom: '&cYou''re not in a kingdom!'
 cmdErrorTargetNoKingdom: '&4{0} &cis not in a kingdom!'
 cmdErrorKingdomNotExist: '&cThe kingdom &4{0} &cdoes not exist!'
+cmdErrorSideNotExist: '&cThe side &4{0} &cdoes not exist!'
 cmdErrorRankNotExist: '&cThe rank &4{0} &cdoes not exist!'
 cmdErrorPlayerNotExist: '&cThe player &4{0} &cdoes not exist!'
 cmdErrorNotOnline: '&cThe player &4{0} &cis not online!'
@@ -77,6 +78,7 @@ cmdSetSpawnExplanation: 'Set your kingdom spawn'
 cmdSetSpawnOtherExplanation: 'Set a kingdom spawn'
 cmdKickExplanation: 'Kick a player from your kingdom'
 cmdSetKingdomExplanation: 'Place a player in a kingdom'
+cmdSetKingdomSideExplanation: 'Set the side that kingdom is sided with'
 cmdInviteExplanation: 'Invite a player to your kingdom'
 cmdReloadExplanation: 'Reload KingdomCraft'
 cmdTpHereExplanation: 'Teleport everyone of your kingdom to you'
@@ -271,6 +273,9 @@ cmdSetKingdomAlready: '&c{0} &4is already in &4{1}&c!'
 cmdSetKingdomTarget: '&aYou have been placed in &2{0}&a!'
 cmdSetKingdomSender: '&aYou placed &2{0} &ain &2{1}&a!'
 
+# /k setside
+cmdSetSideSender: '&2{0} &ais now sided with &2{1}&a!'
+
 # /k create
 cmdCreate: '&aYou created the kingdom &2{0}&a!'
 
@@ -415,6 +420,11 @@ menuKingdomInfoItemLoreRanks: '&7Click to view all ranks of this kingdom'
 
 menuKingdomInfoItemRelations: '&6Relations'
 menuKingdomInfoItemLoreRelations: '&7Click to view all relations with this kingdom'
+
+menuKingdomInfoItemSidedWith: '&6Side &7(&a{0}&7)'
+sidedWithNeither: 'Not yet chosen'
+sidedWithValor: 'Valor'
+sidedWithBandits: 'The Bandits'
 
 menuKingdomInfoItemMembers: '&6Members &7(&a{0}&a)'
 menuKingdomInfoItemLoreMembers: '&7Click to view all members of this kingdom'

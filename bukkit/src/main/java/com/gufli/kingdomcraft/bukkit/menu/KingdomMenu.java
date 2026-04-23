@@ -346,6 +346,26 @@ public class KingdomMenu {
                 }
         );
 
+        builder.withItem(ItemStackBuilder.of("SADDLE", "SADDLE")
+                .withName(text("menuKingdomInfoItemSidedWith", text(target.getSide().getKey())))
+                .build()
+        );
+
+        if (player.hasPermission("*")) {
+            builder.withItem(ItemStackBuilder.skull()
+                            .withName(text("menuKingdomInfoItemMembers", target.getMemberCount() + ""))
+                            .apply(target.getMemberCount() > 0, (b) -> b.withLore(text("menuKingdomInfoItemLoreMembers")))
+                            .build(),
+                    (p, ct) -> {
+                        if (target.getMemberCount() == 0) {
+                            return false;
+                        }
+                        openKingdomMembersList(player, target, () -> openKingdomInfo(player, target, back));
+                        return true;
+                    }
+            );
+        }
+
         if (player.getUser().getKingdom() == target || player.hasPermission("kingdom.spawn.other")) {
             builder.withItem(ItemStackBuilder.of("RED_BED", "BED")
                             .withName(text("menuKingdomInfoItemSpawn"))

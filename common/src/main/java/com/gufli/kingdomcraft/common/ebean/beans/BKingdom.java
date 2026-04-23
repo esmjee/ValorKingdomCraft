@@ -21,6 +21,7 @@ import com.gufli.kingdomcraft.api.KingdomCraftProvider;
 import com.gufli.kingdomcraft.api.domain.Kingdom;
 import com.gufli.kingdomcraft.api.domain.KingdomAttribute;
 import com.gufli.kingdomcraft.api.domain.Rank;
+import com.gufli.kingdomcraft.api.domain.Side;
 import com.gufli.kingdomcraft.api.entity.PlatformLocation;
 import com.gufli.kingdomcraft.api.events.KingdomDeleteEvent;
 import com.gufli.kingdomcraft.api.item.Item;
@@ -50,6 +51,9 @@ public class BKingdom extends BaseModel implements Kingdom {
     public String display;
     public String prefix;
     public String suffix;
+
+    @Enumerated(EnumType.STRING)
+    public Side sidedWith = Side.NEITHER;
 
     @Convert(converter = PlatformLocationConverter.class, attributeName = "spawn")
     public PlatformLocation spawn;
@@ -84,6 +88,14 @@ public class BKingdom extends BaseModel implements Kingdom {
 
     public BKingdom() {
         super();
+    }
+
+    @PrePersist
+    @PreUpdate
+    void normalizeSideWithForPersistence() {
+        if (sidedWith == null) {
+            sidedWith = Side.NEITHER;
+        }
     }
 
     @Override
@@ -130,6 +142,16 @@ public class BKingdom extends BaseModel implements Kingdom {
     @Override
     public void setDisplay(String display) {
         this.display = display;
+    }
+
+    @Override
+    public Side getSide() {
+        return sidedWith != null ? sidedWith : Side.NEITHER;
+    }
+
+    @Override
+    public void setSide(Side side) {
+        this.sidedWith = side != null ? side : Side.NEITHER;
     }
 
     @Override
